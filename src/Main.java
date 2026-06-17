@@ -11,7 +11,7 @@ public class Main {
 
         float[] second = {1.57f, 7.654f, 9.986f};
 
-        int[] third = new int[5];
+        int[] third = new int[3];
         third[0] = 7;
         third[1] = 15;
         third[2] = 30;
